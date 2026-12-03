@@ -1,4 +1,4 @@
-# Hi, I'm Shubham 👋
+# Hi, I'm Shubham 
 
 I'm a Web Developer who loves turning ideas into clean, working code.
 
@@ -14,11 +14,11 @@ I'm currently pursuing my B.Tech in Computer Science and Engineering, and spend 
 
 ### About Me
 
-- 🎓 B.Tech in Computer Science and Engineering
-- 🛠️ Currently learning: Full-Stack Web Development
-- 🧩 Interests: Competitive Programming, Full-Stack Website Building
-- 📫 Reach me at: shubhamsuryawanshi0213@gmail.com
-- 🚀 Open to collaborating on web dev projects and DSA practice groups
+- B.Tech in Computer Science and Engineering
+- Currently learning: Full-Stack Web Development
+- Interests: Competitive Programming, Full-Stack Website Building
+- Reach me at: shubhamsuryawanshi0213@gmail.com
+- Open to collaborating on web dev projects and DSA practice groups
 
 ### Tech Stack
 
